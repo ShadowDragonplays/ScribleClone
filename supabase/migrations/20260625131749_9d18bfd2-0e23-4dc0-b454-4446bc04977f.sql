@@ -1,0 +1,1 @@
+ALTER TABLE public.rooms ADD COLUMN IF NOT EXISTS revealed_letters jsonb NOT NULL DEFAULT '[]'::jsonb;
